@@ -202,7 +202,7 @@ window.SOPA_CONFIG = {
     {
       "id": "a02-lineal-q008",
       "answer": "DETERMINANTE",
-      "clue": "Paso previo para determinar el polinomio característico de una matriz."
+      "clue": "Valor numérico que resume propiedades clave de una matriz cuadrada."
     },
     {
       "id": "a02-lineal-q009",
@@ -236,8 +236,8 @@ window.SOPA_CONFIG = {
     },
     {
       "id": "a02-lineal-q015",
-      "answer": "INDEPENDIENTES",
-      "clue": "Si el determinante de una matriz formada por los vectores es distinto de cero, se dice que los vectores son linealmente..."
+      "answer": "CERRADO",
+      "clue": "Condición que debe cumplir un subconjunto de un espacio vectorial para ser subespacio, además de tener al neutro, es que debe ser..."
     }
   ]
 };
